@@ -1,0 +1,6 @@
+{
+  "name": "AI Mock Interviewer & Code Evaluator",
+  "description": "Voice-enabled AI mock interviewer with real-time feedback, live code editor, syntax & logic evaluation, complexity analysis, and actionable improvement tips.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
